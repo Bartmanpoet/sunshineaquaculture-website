@@ -66,6 +66,7 @@ section h1, section h2 {
   border-radius: 6px; display: grid; place-items: center; color: var(--on-teal-muted); overflow: hidden;
 }
 .hero-media img, .hero-media video { width: 100%; height: 100%; object-fit: cover; }
+.hero.no-media .wrap { grid-template-columns: 1fr; max-width: 760px; }
 .hero h1 { color: var(--on-teal); font-size: clamp(2.4rem, 5vw, 3.6rem); font-weight: 700; line-height: 1.05; margin: 0 0 16px; }
 .tagline { color: #f7b468; letter-spacing: 0.02em; margin: 0 0 16px; }
 .intro { margin: 0; max-width: 32em; }
